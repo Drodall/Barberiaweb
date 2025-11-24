@@ -1,0 +1,284 @@
+/* Tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #fafafa;
+    color: #111;
+    line-height: 1.6;
+}
+
+/* ------------------------------ */
+/* HEADER */
+/* ------------------------------ */
+
+.header {
+    width: 100%;
+    min-height: 80vh;
+    background: #0b1d39; /* Azul profundo estilo barbería americana */
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+    position: relative;
+}
+
+/* Logo */
+.logo {
+    font-family: 'Montserrat', serif;
+    font-size: 32px;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+/* Menú */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    font-size: 16px;
+    transition: .2s;
+}
+
+.navbar ul li a:hover {
+    color: #e63946; /* Rojo barbero elegante */
+}
+
+/* Responsive toggle */
+.menu-toggle { display: none; }
+.menu-label { display: none; }
+
+/* Hero contenido */
+.header-content {
+    width: 90%;
+    margin: 70px auto 0 auto;
+    max-width: 550px;
+}
+
+.header-txt h1 {
+    font-family: 'Montserrat', serif;
+    font-size: 64px;
+    color: #fff;
+}
+
+.subtitulo {
+    color: #e63946;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.header-txt p {
+    color: #dbe2ef;
+    margin-bottom: 25px;
+}
+
+.btn-1 {
+    background: #e63946;
+    padding: 12px 24px;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-1:hover {
+    background: #b92f37;
+}
+
+/* ------------------------------ */
+/* WELCOME */
+/* ------------------------------ */
+
+.welcome {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px 0;
+    width: 90%;
+    margin: auto;
+}
+
+.welcome-img {
+    flex: 1;
+    min-height: 380px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.welcome-1 {
+    background-image: url('images/welcome.jpg');
+}
+
+.welcome-info {
+    flex: 1;
+    padding: 40px;
+}
+
+.welcome-info h2 {
+    font-family: 'Montserrat', serif;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.welcome-info p {
+    margin-bottom: 14px;
+}
+
+/* ------------------------------ */
+/* GALERÍA */
+/* ------------------------------ */
+
+.new {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+/* 👇 Aquí va tu línea pedida + estilo minimalista */
+.gallery-item img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    transition: transform .25s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.03);
+}
+
+/* ------------------------------ */
+/* SABER MÁS */
+/* ------------------------------ */
+
+.saber-mas {
+    width: 90%;
+    margin: 60px auto;
+}
+
+.saber-mas h2 {
+    font-family: 'Montserrat', serif;
+    font-size: 30px;
+    color: #0b1d39;
+    margin-bottom: 10px;
+}
+
+.saber-mas p {
+    color: #444;
+    margin-bottom: 25px;
+}
+
+/* ------------------------------ */
+/* FOOTER */
+/* ------------------------------ */
+
+.footer {
+    background: #0b1d39;
+    padding: 40px 0;
+    color: #dbe2ef;
+    margin-top: 50px;
+}
+
+.footer-content {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-item h3 {
+    color: #e63946;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', serif;
+}
+
+.footer-social {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.footer-social h3 {
+    color: #e63946; /* Rojo barbero */
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 10px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: #ffffff;
+    transition: .3s;
+}
+
+.social-links a:hover {
+    color: #e63946;
+}
+
+
+/* ------------------------------ */
+/* RESPONSIVE */
+/* ------------------------------ */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: absolute;
+        top: 90px;
+        right: 0;
+        width: 100%;
+        background: #0b1d39;
+        display: none;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .menu-label {
+        display: block;
+        cursor: pointer;
+    }
+
+    .menu-toggle:checked ~ .navbar {
+        display: block;
+    }
+
+    .welcome {
+        flex-direction: column;
+    }
+}
